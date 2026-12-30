@@ -13,6 +13,9 @@
 | v3 | https://yumie-works.github.io/mizunara-life-demo/v3.html | v2-1から、入力部品を一部変更（生年月日・性別・住所の自動入力） |
 | v4 | https://yumie-works.github.io/mizunara-life-demo/v4.html | v3から、画面の流れと仕様を変更（職業ステップの追加、電話番号の形式、確認用メール欄の廃止） |
 | v5 | https://yumie-works.github.io/mizunara-life-demo/v5.html | v4から、タイミングを変更（保険料計算・住所自動入力の待ち、約款のスクロール） |
+| v4b | https://yumie-works.github.io/mizunara-life-demo/v4b.html | v4から、見た目だけを変更（画面崩れの検知テスト用。操作はv4と同じ） |
+| compare-base | https://yumie-works.github.io/mizunara-life-demo/compare-base.html | 見た目の比較用ページ（正常版） |
+| compare-broken | https://yumie-works.github.io/mizunara-life-demo/compare-broken.html | 見た目の比較用ページ（画面崩れ版） |
 
 ## 申込の流れ
 
@@ -109,6 +112,17 @@
 | 住所の自動入力 | 郵便番号を7桁入れるとすぐに住所が入る | 「住所を検索しています…」と表示され、約1.5秒後に住所が入る |
 | 重要事項説明書への同意 | すぐにチェックできる | 重要事項説明書（抜粋）の枠を最後までスクロールしないと、同意欄にチェックできない |
 
+## v4bについて（v4との差分）
+
+画面崩れを見つけるテストを試すためのページです。v4を正常版、v4bを崩れ版として見比べて使います。
+
+- 変えたのは見た目だけです。操作の流れ、入力チェック、`id`、`data-testid` はv4と同じで、申込完了まで進めます。
+- 崩れには、一目で分かるものから、見比べないと気づきにくいものまであります。
+- フッターに「表示日時」を追加しています。開くたびに変わりますが、崩れではありません。申込番号も同じです。
+- 比べるときは、画面幅（1280px推奨）と、端末のライト／ダーク表示の設定をそろえてください。
+
+どこを崩したかは、検証の答えになるため、ここには書いていません。
+
 ## ファイル構成
 
 ```
@@ -118,6 +132,9 @@ v2-1.html    … v2-1
 v3.html      … v3
 v4.html      … v4
 v5.html      … v5
+v4b.html     … v4b
+compare-base.html    … 比較用（正常版）
+compare-broken.html  … 比較用（画面崩れ版）
 README.md    … このファイル
 ```
 
